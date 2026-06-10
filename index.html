@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Destino Certo Turismo - sua agência de viagens para destinos incríveis no Brasil.">
+    <title>Destino Certo Turismo</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo.destinocerto.png" alt="Logo Destino Certo Turismo">
+                <span>Destino Certo Turismo</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="destinos.html">Destinos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pacotes.html">Pacotes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">Contato</a>
+                    </li>
+                </ul>
+                <button id="modoEscuro" type="button" class="btn btn-outline-light ms-lg-3">Modo Escuro</button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="banner">
+        <div class="container text-center">
+            <h1>Descubra Destinos Incríveis</h1>
+            <p>Explore praias, montanhas e destinos históricos com roteiros planejados para cada estilo de viagem.</p>
+            <a href="destinos.html" class="btn btn-primary btn-lg">Ver Destinos</a>
+        </div>
+    </section>
+
+    <section class="sobre container py-5">
+        <h2>Quem Somos</h2>
+        <p>Criamos pacotes nacionais com transporte, hospedagem e passeios selecionados para deixar sua viagem mais prática e confortável.</p>
+    </section>
+
+    <section class="controle text-center py-4">
+        <button id="btnMostrar" type="button" class="btn btn-success" aria-expanded="true">Mostrar/Ocultar Destinos em Destaque</button>
+    </section>
+
+    <section id="conteudoDestinos" class="container my-5">
+        <h2 class="text-center mb-5">Destinos em Destaque</h2>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <article class="card h-100">
+                    <img src="noronha.jpg" class="card-img-top" loading="lazy" alt="Fernando de Noronha">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">Fernando de Noronha</h3>
+                        <p class="card-text">Praias paradisíacas e águas cristalinas.</p>
+                        <a href="destinos.html" class="btn btn-primary">Saiba Mais</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <article class="card h-100">
+                    <img src="gramado.jpg" class="card-img-top" loading="lazy" alt="Gramado">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">Gramado</h3>
+                        <p class="card-text">Cidade charmosa com clima europeu.</p>
+                        <a href="destinos.html" class="btn btn-primary">Saiba Mais</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <article class="card h-100">
+                    <img src="rio.jpg" class="card-img-top" loading="lazy" alt="Rio de Janeiro">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">Rio de Janeiro</h3>
+                        <p class="card-text">Praias, montanhas e pontos turísticos famosos.</p>
+                        <a href="destinos.html" class="btn btn-primary">Saiba Mais</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="estatisticas py-5">
+        <div class="numero">
+            <h3>+5.000</h3>
+            <p>Clientes Atendidos</p>
+        </div>
+        <div class="numero">
+            <h3>15</h3>
+            <p>Anos de Experiência</p>
+        </div>
+    </section>
+
+    <section class="cta py-5 text-center">
+        <h2>Pronto para sua próxima viagem?</h2>
+        <p>Escolha um dos nossos pacotes e embarque em uma experiência inesquecível.</p>
+        <a href="pacotes.html" class="btn btn-success">Ver Pacotes</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4 mb-md-0 footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <img src="logo.destinocerto.png" alt="Logo Destino Certo Turismo">
+                </a>
+                <h4>Destino Certo Turismo</h4>
+                <p>Agência especializada em turismo nacional.</p>
+            </div>
+            <div class="col-md-4 mb-4 mb-md-0">
+                <h4>Links</h4>
+                <p><a href="index.html">Início</a></p>
+                <p><a href="destinos.html">Destinos</a></p>
+                <p><a href="pacotes.html">Pacotes</a></p>
+                <p><a href="contato.html">Contato</a></p>
+            </div>
+            <div class="col-md-4">
+                <h4>Contato</h4>
+                <p>(11) 0000-0000</p>
+                <p>contato@destinocerto.com.br</p>
+            </div>
+        </div>
+        <hr>
+        <p class="text-center mb-0">© 2026 Destino Certo Turismo</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>

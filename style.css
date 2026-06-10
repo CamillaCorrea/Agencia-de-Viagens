@@ -1,0 +1,479 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #f3ede5;
+    --surface: #ffffff;
+    --text: #2f3f37;
+    --muted: #5f6b64;
+    --accent: #31614a;
+    --accent-soft: #d6ecde;
+    --button: #2b5f46;
+    --button-hover: #244f3d;
+    --footer-bg: #1f3b2d;
+    --footer-text: #f4f1e7;
+    --footer-muted: #d7cbbd;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #f8f2e8 0%, #eef1ee 100%);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: var(--accent);
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+    color: #fff;
+}
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.navbar-brand img {
+    max-height: 42px;
+    width: auto;
+    display: inline-block;
+}
+
+.footer-logo img {
+    max-height: 72px;
+    width: auto;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: #ffd43b;
+}
+
+body.dark-mode {
+    background: #08110f;
+    color: #e7f3e9;
+}
+
+body.dark-mode .navbar {
+    background: #142a24;
+}
+
+body.dark-mode .navbar-brand,
+body.dark-mode .navbar-nav .nav-link {
+    color: #d8e9de;
+}
+
+body.dark-mode .navbar-nav .nav-link.active,
+body.dark-mode .navbar-nav .nav-link:hover {
+    color: #ffd43b;
+}
+
+body.dark-mode .banner,
+body.dark-mode .banner-pagina,
+body.dark-mode .reservas,
+body.dark-mode .card,
+body.dark-mode .formulario-contato,
+body.dark-mode .info-contato {
+    background: #11221b;
+    color: #e7f3e9;
+    border-color: rgba(255,255,255,.08);
+}
+
+body.dark-mode .card:hover {
+    box-shadow: 0 12px 28px rgba(0,0,0,.34);
+}
+
+body.dark-mode .site-footer {
+    background: #0f1b17;
+    color: #c7d7c7;
+}
+
+body.dark-mode .site-footer a {
+    color: #c7d7c7;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select,
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+    background: #172a23;
+    border-color: rgba(255,255,255,.16);
+    color: #e7f3e9;
+}
+
+body.dark-mode .form-control::placeholder,
+body.dark-mode .form-select option {
+    color: #9eb39c;
+}
+
+body.dark-mode .btn-outline-light {
+    color: #fff;
+    border-color: rgba(255,255,255,.55);
+}
+
+.footer-grid {
+    display: grid;
+    gap: 1.75rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.footer-grid h4 {
+    margin-bottom: 1rem;
+}
+
+.footer-links a {
+    display: block;
+    margin-bottom: .5rem;
+}
+
+.contato-container {
+    padding-bottom: 40px;
+}
+
+.info-contato,
+.formulario-contato {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 24px rgba(0,0,0,.06);
+}
+
+.info-contato p,
+.formulario-contato p {
+    color: var(--muted);
+}
+
+.formulario-contato .form-label {
+    font-weight: 600;
+    color: #3f5b4a;
+}
+
+.alert {
+    border-radius: 12px;
+}
+
+.reserva-form {
+    background: rgba(49,97,74,.05);
+    border-radius: 14px;
+    padding: 16px;
+}
+
+body.dark-mode .reserva-form {
+    background: rgba(255,255,255,.06);
+}
+
+.banner,
+.banner-pagina {
+    background: linear-gradient(rgba(18,59,37,.75), rgba(46,99,76,.55)), url("img/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+}
+
+.banner-pagina {
+    background: linear-gradient(180deg, rgba(49,97,74,.95), rgba(49,97,74,.8)), url("img/banner.jpg");
+}
+
+.banner h1,
+.banner-pagina h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 1rem;
+}
+
+.banner p,
+.banner-pagina p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.sobre {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.sobre h2,
+.banner-pagina h1,
+.formulario-contato h2,
+.info-contato h2 {
+    margin-bottom: 1rem;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform .3s ease, box-shadow .3s ease;
+    box-shadow: 0 5px 18px rgba(0,0,0,.08);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(0,0,0,.12);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body h2,
+.card-body h3,
+.card-body h5 {
+    margin-bottom: .75rem;
+}
+
+.estatisticas {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 60px 20px;
+    background: white;
+    flex-wrap: wrap;
+}
+
+.numero {
+    text-align: center;
+    min-width: 180px;
+}
+
+.numero h3 {
+    color: #3f5b4a;
+    font-size: 2.2rem;
+    margin-bottom: .5rem;
+}
+
+.cta {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.reservas {
+    background: rgba(49,97,74,.08);
+    border-radius: 20px;
+    padding: 40px 30px;
+}
+
+.reservas h2 {
+    margin-bottom: .5rem;
+}
+
+.reservas p,
+.reserva-form .form-label {
+    color: #5f6b64;
+}
+
+.reserva-form .form-control {
+    border-color: rgba(49,97,74,.25);
+}
+
+#reservasLista .list-group-item {
+    background: #fdfdf8;
+    border: 1px solid rgba(49,97,74,.12);
+}
+
+#reservasLista .btn-outline-secondary {
+    color: var(--text);
+    border-color: rgba(0,0,0,.1);
+}
+
+.site-footer {
+    background: var(--footer-bg);
+    color: var(--footer-text);
+    padding: 40px 20px;
+}
+
+.site-footer a {
+    color: var(--footer-text);
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.site-footer a:hover {
+    color: #ffd43b;
+}
+
+.site-footer h4,
+.site-footer h3 {
+    color: #fff;
+    margin-bottom: .75rem;
+}
+
+.site-footer p {
+    color: var(--footer-muted);
+}
+
+.site-footer hr {
+    border-color: rgba(255,255,255,.15);
+    margin: 1.5rem 0;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.12);
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+}
+
+footer .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(180px, 1fr));
+    gap: 2rem;
+    align-items: start;
+}
+
+footer .footer-links a {
+    display: block;
+    margin-bottom: .35rem;
+}
+
+.btn-primary,
+.btn-success {
+    background: var(--button);
+    border-color: var(--button);
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+.btn-outline-light:hover {
+    background: var(--button-hover);
+    border-color: var(--button-hover);
+}
+
+.card {
+    background: var(--surface);
+}
+
+.card-body p {
+    color: #545d55;
+}
+
+.banner p,
+.banner-pagina p {
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+}
+
+.contato-container {
+    padding: 40px 0;
+}
+
+.formulario-contato,
+.info-contato {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.08);
+}
+
+.formulario-contato {
+    padding: 30px;
+}
+
+.info-contato {
+    padding: 30px;
+}
+
+.formulario-contato input,
+.formulario-contato select,
+.formulario-contato textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.formulario-contato input:focus,
+.formulario-contato select:focus,
+.formulario-contato textarea:focus {
+    border-color: #3f5b4a;
+    box-shadow: 0 0 0 4px rgba(63,91,74,.08);
+    outline: none;
+}
+
+.btn-reservar {
+    width: 100%;
+}
+
+.btn-outline-light:hover {
+    background: var(--button-hover);
+    border-color: var(--button-hover);
+}
+
+.card {
+    background: var(--surface);
+}
+
+.card-body p {
+    color: #545d55;
+}
+
+.banner p,
+.banner-pagina p {
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+}
+
+.dark-mode {
+    background: #121212;
+    color: #eee;
+}
+
+.dark-mode .navbar {
+    background: #1f1f1f;
+}
+
+.dark-mode .navbar-brand,
+.dark-mode .navbar-nav .nav-link {
+    color: #fff;
+}
+
+.dark-mode .navbar-nav .nav-link:hover,
+.dark-mode .navbar-nav .nav-link.active {
+    color: #ffd43b;
+}
+
+.dark-mode .card,
+.dark-mode .formulario-contato,
+.dark-mode .info-contato {
+    background: #1e1e1e;
+    color: #f5f5f5;
+}
+
+.dark-mode input,
+.dark-mode textarea,
+.dark-mode select {
+    background: #2a2a2a;
+    color: #f5f5f5;
+    border-color: #444;
+}
+
+.dark-mode .site-footer {
+    background: #111;
+}
+
+@media (max-width: 768px) {
+    .banner,
+    .banner-pagina {
+        padding: 70px 20px;
+    }
+
+    .estatisticas {
+        flex-direction: column;
+    }
+}
